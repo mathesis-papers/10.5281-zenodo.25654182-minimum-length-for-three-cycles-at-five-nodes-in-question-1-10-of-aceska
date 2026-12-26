@@ -1,0 +1,379 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Minimum length by base order; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For three directed cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, Section 1.2, p. 4), balance and an explicit labeling give minimum common length seven over all admissible bases. Under the unshifted weighted sum, the minimum is seven at base orders 5, 7, 9 and 13 and eight at every other order at least five. One labeling of three octagons works at all these orders. The exclusions at orders 11, 15 and 17 use a finite computation.
+\end{abstract}
+
+\section{Two meanings of minimum length}
+Aceska, Lort, Ripperger and Wilcher ask in \cite[Section 1.2, Question 1.10, p.~4]{ALRW},
+\lq\lq Given positive integers $p$ and $s$, what is the minimal value of $L$ such
+that $p\overrightarrow{C}_L$ is an $s$-node ornament?''
+For $p=3$ and $s=5$ the minimum over all bases is seven.
+Three heptagons work at order five but fail at order six. We determine
+all four orders admitting heptagons and give one pattern of three
+octagons for every order at least five.
+
+Aceska, Lort and Ripperger introduced ornaments \cite[Section 1.2]{ALR}
+and constructed a five-node ornament with four cycles
+\cite[Theorem 2.1, p.~6, and Fig.~11, p.~18]{ALR}. Ma and Zhang
+\cite[Theorem 1, p.~1]{many} treat five nodes with six or more cycles.
+For three cycles, the bound in \cite[Corollary 4]{sharp} and the parity
+test in \cite[p.~3]{two} exclude lengths below seven. Attainment
+requires the five balances to hold simultaneously.
+
+We use the convention of \cite[Definitions 1.1--1.2]{ALRW}.
+A vertex's weight is the sum of its incoming neighbors' labels minus
+the sum of its outgoing neighbors' labels. A base is a nonempty finite
+oriented simple graph of order $n$ with a bijection onto $1,\ldots,n$
+that gives every vertex the same weight. Such a labeling is called
+difference distance magic. The common weight is zero
+\cite[Theorem 1]{Altman}. Indeed, multiplying each weight by the
+vertex label and summing cancels each arc's endpoint product, and
+the label sum is positive.
+
+Label $p$ disjoint directed cycles of length $L\ge3$ bijectively by
+$n+1,\ldots,n+pL$. At vertex $v$ of label $h(v)$ the internal weight
+$w(v)$ is the predecessor's label minus the successor's, hence nonzero
+\cite[Remark 1, (2), p.~5]{ALR}. The unshifted weighted sum
+\cite[Definition 5.2 and Theorem 5.3, p.~15]{AAM} requires $|w(v)|\le n$.
+For $w(v)=k>0$ draw an arc from $v$ to base label $k$, and for
+$w(v)=-k<0$ reverse that arc. This cancels the weight at $v$.
+Base label $k$ keeps weight zero precisely when
+\begin{equation}\label{eq:balance}
+  \sum_{w(v)=k} h(v)=\sum_{w(v)=-k} h(v).
+\end{equation}
+The base vertices incident to new arcs are the nodes. Thus the cycles
+form an $s$-node ornament exactly when the balances hold and $s$
+distinct magnitudes occur
+\cite[Definitions 1.4--1.5, p.~2]{ALRW}.
+
+\section{The minimum over all bases}
+\begin{theorem}
+The least integer $L\ge3$ for which three disjoint directed cycles of
+length $L$ form a five-node ornament by unshifted weighted sum on some
+difference distance magic oriented graph is seven.
+\end{theorem}
+\begin{proof}
+Group vertices by $|w(v)|$ as in \cite[proof of Corollary 2.9, p.~12]{ALRW}.
+Both sides of \eqref{eq:balance} are nonempty at a used node, and two
+singletons cannot balance. Thus $3L\ge15$. Ma and Zhang use this
+count for arbitrary ornaments \cite[proof of Theorem 1, p.~2]{arcs}.
+Their bound $7k\ge22s+1$ for $k$ cycle vertices at $s$ nodes
+\cite[Corollary 4, p.~4]{sharp} already gives $21L\ge111$, hence $L\ge6$.
+
+Here is the triple argument for the borderline case, used by Ma and Zhang
+for two cycles at four nodes \cite[proof of Theorem 1, p.~2]{four} and
+for $3s$ labels \cite[Corollary 4 and the following discussion, pp.~3--4]{diagonal}.
+If $L=5$, each group is a triple with $a+b=c$. The five sets $\{0,a,c\}$
+have positive differences $a,b,c$ covering $[n+1,n+15]$ once.
+For $m$ triples of integers whose positive differences cover $[d,d+3m-1]$ once,
+Bermond, Kotzig and Turgeon \cite[Proposition 2.1]{BKT} proved
+$m\ge 2d-1$. Bermond, Brouwer and Germa \cite[Proposition 1(i), p.~35]{BBG}
+and Liu et al.\ \cite[Proposition 1.2(1)]{Liu} restate this bound.
+Here $m=5$ and $d=n+1$. Indeed, the five labels
+$c$ carry half the total sum, so
+\[
+  15n+120=2\sum c\le 2\sum_{j=11}^{15}(n+j)=10n+130.
+\]
+Thus $n\le2$, whereas five nodes require $n\ge5$. If $L=6$ the
+sum $18n+171$ is odd. Every group has even sum by \eqref{eq:balance},
+as in the bipartite case \cite[proof of Theorem 5]{Altman}. For this
+parity test on cycle ornaments see Ma and Zhang
+\cite[proof of Theorem 1, p.~3]{two} and \cite[Section 2, p.~2]{many}.
+
+For $L=7$ take the edgeless base of order five. In the first row below,
+add five to each entry and read each tuple in cyclic order. The first
+vertex, for example, has weight $10-7=3$. The balances in order of
+increasing $k$ are
+\[
+\begin{gathered}
+ 8+17=25,\qquad 10+23=12+21,\qquad 6+16=7+15,\\
+ 11+14+19=18+26,\qquad 20+24=9+13+22 .
+\end{gathered}
+\]
+These account for every label from 6 to 26 and use all five nodes.
+\end{proof}
+
+\paragraph{Cycle labelings.}
+The entries are offsets. Add the base order $n$ to each entry on its
+row. The last row works for every $n\ge5$.
+{\small\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{@{}rccc@{}}
+\toprule
+\text{Order}&\text{First cycle}&\text{Second cycle}&\text{Third cycle}\\
+\midrule
+5&(1,2,4,7,6,3,5)&(8,20,9,16,11,13,15)&(10,21,14,17,19,12,18)\\
+7&(1,3,2,7,4,5,8)&(6,12,10,14,13,9,11)&(15,21,20,18,16,17,19)\\
+9&(1,8,3,7,9,2,13)&(4,16,5,12,11,6,10)&(14,17,18,15,19,20,21)\\
+13&(1,5,2,9,6,4,10)&(3,14,8,12,11,7,13)&(15,17,20,19,18,16,21)\\
+\midrule
+n&(1,4,6,2,8,5,3,7)&(9,16,13,15,14,11,10,12)&(17,23,19,21,24,18,22,20)\\
+\bottomrule
+\end{array}
+\]}
+For orders $7,9,13$ the common sums on the two sides of
+\eqref{eq:balance}, in increasing order of the five magnitudes, are
+respectively
+\[
+(23,53,45,40,28),\quad (49,46,37,28,50),\quad(34,53,54,54,57).
+\]
+The magnitudes are $1,2,3,4,5$ except at order nine, where they are
+$1,2,4,5,6$. In the last row, at each of $k=1,3,4,5$ both sides consist
+of two labels summing to $2n+25$. At $k=2$ each has four summing
+to $4n+50$. Each row uses the consecutive offsets exactly once.
+
+\newpage
+\section{The minimum at each order}
+\paragraph{Changing the base.}
+In the transfer discussed in \cite[p.~3]{ALRW}, adding an integer
+$t\ne0$ to every cycle label preserves each internal weight
+\cite[Lemma 4.2, p.~9]{AAM}. It adds $t$ per term to each side of
+\eqref{eq:balance}. Thus a valid labeling transfers to a base of order
+$n+t$ containing all the magnitudes exactly when both signs occur equally
+often at each magnitude. Ma and Zhang give this criterion for positive
+translations at any number of nodes \cite[Corollary 5, p.~4]{two}
+and in both directions at five nodes \cite[Section 2, p.~3]{many}.
+Compare the equal counts for a universal four-cycle pattern in
+\cite[proof of Lemma 2.2, pp.~9--10]{ALR}.
+Equal counts are impossible for 21 vertices. Even a new labeling need
+not suffice, as the next proof shows.
+
+\begin{corollary}
+The least common length of three directed cycles admitting a five-node
+ornament by unshifted weighted sum on every difference distance magic
+base of order at least five is eight, even allowing a different labeling
+on each base.
+\end{corollary}
+\begin{proof}
+Theorem~1 excludes smaller lengths than seven. At order six the 21 new
+labels would sum to $21(6+11)$, an odd number. The last row attains eight.
+\end{proof}
+
+\begin{theorem}
+On any difference distance magic oriented base of order $n\ge5$, the least
+common length of three directed cycles forming a five-node ornament by
+unshifted weighted sum is seven if $n\in\{5,7,9,13\}$ and eight otherwise.
+\end{theorem}
+\begin{proof}
+At length seven, $21(n+11)$ must be even, so $n$ is odd. We adapt the
+cancellation argument for a single odd group in Ma and Zhang
+\cite[completion of the proof of Theorem 1, p.~3]{two}.
+For the sign counts at five nodes see also
+\cite[proof of Corollary 2, p.~4]{many}.
+If $n>18$,
+the two smallest new labels sum to $2n+3>n+21$. Thus each side of
+\eqref{eq:balance} needs at least two terms. The five group sizes must
+be $4,4,4,4,5$. Each group of four contributes zero to $\sum_v w(v)$,
+and the group of five splits three against two, contributing its magnitude
+with one sign. This contradicts cancellation around each cycle
+\cite[Remark 1, p.~5]{ALR}.
+
+For $n=11,15,17$, fix any five-element set $S\subseteq\{1,\ldots,n\}$.
+On each cycle number positions from zero. Write $X_j$ for the offset at
+position $2j$ modulo seven, with all indices taken modulo seven. Its weight
+is $X_{j+3}-X_{j+4}$ since $2\cdot3\equiv-1$ and $2\cdot4\equiv1$ modulo seven.
+Thus the magnitudes lie in $S$ exactly when consecutive entries of $X$
+have absolute difference in $S$, including the closing pair.
+Starting at the minimum and trying every signed step in $S$ enumerates
+all cycles up to rotation. The minimum is at most 15 since six larger
+offsets must remain.
+
+For a cycle $C$ store its offset set, its magnitude set, and the residue
+\[
+ H(C)=\sum_{a\in C}\bigl(R_a+\operatorname{sgn}(w_a) K_{|w_a|}(n+a)\bigr)
+ \pmod {2^{64}},
+\]
+where $a$ ranges over offsets, $w_a$ is the corresponding weight and
+$R_a,K_k$ are fixed integer coefficients for each $S$.
+Any solution has three disjoint offset sets and total residue
+$\sum_{a=1}^{21} R_a$ by \eqref{eq:balance}. Choose the cycle containing
+1 first and the one containing the smallest unused offset second. Look
+up every third cycle with the required residue and test disjointness
+and union of magnitudes. A collision can only add candidates.
+Appendix~A finds none. The table attains seven at the remaining odd
+orders below 19 and eight at every order, completing the proof.
+\end{proof}
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/4b7f0ed11937d590df719f20ba3ee8f054f3d69c/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeThreeCycles.lean}{\texttt{threeCycles\_fiveNode\_minimum}}
+proves Theorem~1 with the order-five witness above. The
+\href{https://github.com/the-omega-institute/trureturing/blob/4b7f0ed11937d590df719f20ba3ee8f054f3d69c/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeFamilies.lean}{definition of feasible lengths}
+and the \href{https://github.com/the-omega-institute/trureturing/blob/4b7f0ed11937d590df719f20ba3ee8f054f3d69c/D5/S3/Combinatorics/EdgeLabeling/DDMOGThreeNodeOrnaments/OrnamentBlocks.lean}{table construction}
+are shared with the formalization in Ma and Zhang \cite[p.~5]{many}. The written proofs of
+Corollary~2 and Theorem~3 use the table, with Appendix~A supplying
+the three exclusions in Theorem~3.
+
+\newpage
+\paragraph{Comparison with other cases.}
+The arguments with triples in Ma and Zhang
+\cite[Corollary 4]{sharp}, \cite[Theorem 1]{four} and
+\cite[Corollary 4]{diagonal} constrain the sums at the nodes.
+The count for arbitrary ornaments \cite[Theorem 1]{arcs} also
+bounds the number of internal arcs. For three heptagons there are
+already 21 such arcs, well above the required 15.
+The translation test \cite[Corollary 5]{two}, \cite[Section 2]{many}
+rules out reusing the same pattern at two orders. It leaves open
+which orders allow different patterns. Theorem~3 answers this by
+combining the four heptagon labelings with cancellation and the three
+finite exclusions.
+
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{AAM} R. Aceska, N. Arcila-Maya, J. Carlson, A. Marr, M. Parnes,
+K. Ryan, H. Schuerger and J. F. Vasquez,
+\emph{New Results on Difference Distance Magic Labelings},
+\href{https://arxiv.org/abs/2601.20492v1}{arXiv:2601.20492v1} (2026).
+\bibitem{ALR} R. Aceska, M. Lort and A. Ripperger,
+\emph{Ornaments and Difference Distance Magic Oriented Graphs},
+\href{https://arxiv.org/abs/2606.16001v3}{arXiv:2606.16001v3} (2026).
+\bibitem{ALRW} R. Aceska, M. Lort, A. Ripperger and Z. Wilcher,
+\emph{Questions of minimality for DDMOGs and cycle ornaments},
+\href{https://arxiv.org/abs/2611.10196v1}{arXiv:2611.10196v1} (2026).
+\bibitem{Altman} K. Altman, L. Calzado, B. Freyberg, P. Kov\'a\v{r},
+E. Lewis, A. Marr, L. Ross and R. Via,
+\emph{Difference distance magic oriented graphs},
+Res. Math. Sci. \textbf{11} (2024), \href{https://doi.org/10.1007/s40687-024-00482-7}{67}.
+\bibitem{BBG} J.-C. Bermond, A. E. Brouwer and A. Germa,
+\emph{Syst\`emes de triplets et diff\'erences associ\'ees},
+Probl\`emes combinatoires et th\'eorie des graphes, Colloques internationaux
+du CNRS 260 (1978), 35--38. \href{https://hal.science/hal-02322623v1}{\mbox{hal-02322623}}.
+\bibitem{BKT} J.-C. Bermond, A. Kotzig and J. Turgeon,
+\emph{On a combinatorial problem of antennas in radioastronomy},
+Combinatorics (Keszthely, 1976), Colloq. Math. Soc. J\'anos Bolyai
+18 (1978), 135--149. \href{https://hal.science/hal-02322841v1}{\mbox{hal-02322841}}.
+\bibitem{Liu} H. Liu, T. Feng, X. Wang and M. Zhang,
+\emph{Perfect difference families, perfect systems of difference sets and their applications},
+\href{https://arxiv.org/abs/2510.20446v1}{arXiv:2510.20446v1} (2025).
+\bibitem{sharp} H. Ma and W. Zhang,
+\emph{When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound},
+version 1, Zenodo (21 December 2026).
+\href{https://doi.org/10.5281/zenodo.25470564}{doi:10.5281/zenodo.25470564}.
+\bibitem{two} H. Ma and W. Zhang,
+\emph{Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher},
+version 1, Zenodo (21 December 2026).
+\href{https://doi.org/10.5281/zenodo.25502227}{doi:10.5281/zenodo.25502227}.
+\bibitem{four} H. Ma and W. Zhang,
+\emph{Feasible lengths for the two-cycle, four-node ornament problem of Aceska, Lort, Ripperger and Wilcher},
+version 2, Zenodo (21 December 2026).
+\href{https://doi.org/10.5281/zenodo.25503262}{doi:10.5281/zenodo.25503262}.
+\bibitem{diagonal} H. Ma and W. Zhang,
+\emph{Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher},
+version 2, Zenodo (23 December 2026).
+\href{https://doi.org/10.5281/zenodo.25571757}{doi:10.5281/zenodo.25571757}.
+\bibitem{arcs} H. Ma and W. Zhang,
+\emph{Three internal arcs per node in unshifted ornaments (a partial answer to Aceska, Lort, Ripperger and Wilcher)},
+version 3, Zenodo (25 December 2026).
+\href{https://doi.org/10.5281/zenodo.25616996}{doi:10.5281/zenodo.25616996}.
+\bibitem{many} H. Ma and W. Zhang,
+\emph{Minimum cycle lengths for five-node ornaments: Answering Question 1.10 of Aceska, Lort, Ripperger and Wilcher for six or more directed cycles},
+version 1, Zenodo (25 December 2026).
+\href{https://doi.org/10.5281/zenodo.25627283}{doi:10.5281/zenodo.25627283}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+\newpage
+\appendix
+\section{Finite exclusion program}
+Compile the listing with a C++17 compiler using optimization and 32-bit
+\texttt{int}. Normal termination prints the order and number of sets
+examined, giving $(11,462)$, $(15,3003)$ and $(17,6188)$. A surviving
+triple or insufficient storage stops the program abnormally.
+{\fontsize{8.5}{9.1}\selectfont
+\begin{verbatim}
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+using U = uint64_t;
+struct Cycle { U h; int mask, next, used; };
+Cycle c[1000000];
+int head[1<<20], start[16], total, X[7], S[5], n, sets;
+U R[22], K[21], goal;
+U coefficient() {
+    static U x = 31;
+    x ^= x<<13; x ^= x>>7; x ^= x<<17;
+    return x;
+}
+int bucket(U h) { return h % (1<<20); }
+void generate(int i, int m) {
+    if (i<7) {
+        for (int d:S) for (int t=-1;t<=1;t+=2) {
+            int a=X[i-1]+t*d;
+            if (a>X[0] && a<=21 && !(m & (1<<a))) {
+                X[i]=a; generate(i+1,m | (1<<a));
+            }
+        }
+        return;
+    }
+    if (!K[X[6]-X[0]]) return;
+    U h=0; int used=0;
+    for (int j=0;j<7;j++) {
+        int a=X[j], w=X[(j+3)%7]-X[(j+4)%7];
+        used |= 1<<std::abs(w);
+        h+=R[a]+(w>0 ? K[w] : -K[-w])*(n+a);
+    }
+    int b=bucket(h);
+    if (++total>=1000000) std::abort();
+    c[total]={h,m,head[b],used}; head[b]=total;
+}
+void test() {
+    sets++;
+    for (int i=1;i<=total;i++) head[bucket(c[i].h)]=0;
+    total=0;
+    for (U &k:K) k=0;
+    int all=0;
+    for (int d:S) { K[d]=coefficient() | 1; all |= 1<<d; }
+    for (int a=1;a<=15;a++) {
+        start[a]=total+1; X[0]=a; generate(1,1<<a);
+    }
+    for (int i=1;i<start[2];i++) {
+        int a=2;
+        while (c[i].mask & (1<<a)) a++;
+        for (int j=start[a];j<start[a+1];j++) {
+            if (c[i].mask & c[j].mask) continue;
+            U h=goal-c[i].h-c[j].h;
+            for (int l=head[bucket(h)];l;l=c[l].next)
+                if (c[l].h==h && !(c[l].mask & (c[i].mask|c[j].mask))
+                    && (c[i].used|c[j].used|c[l].used)==all)
+                    std::abort();
+        }
+    }
+}
+void choose(int i,int a) {
+    if (i==5) { test(); return; }
+    for (;a<=n;a++) { S[i]=a; choose(i+1,a+1); }
+}
+int main() {
+    for (int a=1;a<=21;a++) goal+=(R[a]=coefficient());
+    for (n=11;n<=17;n+=2) if (n!=13) {
+        sets=0; choose(0,1); std::printf("%d %d\n",n,sets);
+    }
+}
+\end{verbatim}
+}
+\end{document}

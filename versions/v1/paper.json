@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 77433,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "704215a1c94d35cb8471da748e6fad5e82e79da40aa8f05a829822f4338188e8",
+      "sha256": "704215a1c94d35cb8471da748e6fad5e82e79da40aa8f05a829822f4338188e8"
+    },
+    "source": {
+      "bytes": 7502,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4746a4043894cbe50b2bc82a7822de7fb7c9f395ebb54034ba66952c2770131a",
+      "sha256": "4746a4043894cbe50b2bc82a7822de7fb7c9f395ebb54034ba66952c2770131a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For three directed cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, Section 1.2, p. 4), balance and an explicit labeling give minimum common length seven over all admissible bases. Under the unshifted weighted sum, the minimum is seven at base orders 5, 7, 9 and 13 and eight at every other order at least five. One labeling of three octagons works at all these orders. The exclusions at orders 11, 15 and 17 use a finite computation.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "4b7f0ed11937d590df719f20ba3ee8f054f3d69c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/4b7f0ed11937d590df719f20ba3ee8f054f3d69c/D5/S3/Combinatorics/EdgeLabeling/DDMOGFiveNodeThreeCycles.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 77433,
+      "sha256": "704215a1c94d35cb8471da748e6fad5e82e79da40aa8f05a829822f4338188e8",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-five-node-three-cycles/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-26T10:19:27.026793185Z",
+    "record": "aceska-lort-ripperger-wilcher-five-node-three-cycles",
+    "repository_name": "10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska",
+    "source": {
+      "bytes": 7502,
+      "sha256": "4746a4043894cbe50b2bc82a7822de7fb7c9f395ebb54034ba66952c2770131a",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-five-node-three-cycles/files/source?version=1"
+    },
+    "title": "Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-26T10:19:27.026793185Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "aceska-lort-ripperger-wilcher-five-node-three-cycles"
+  }
+}
