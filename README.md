@@ -5,13 +5,15 @@
 For three directed cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, Section 1.2, p. 4), balance and an explicit labeling give minimum common length seven over all admissible bases. Under the unshifted weighted sum, the minimum is seven at base orders 5, 7, 9 and 13 and eight at every other order at least five. One labeling of three octagons works at all these orders. The exclusions at orders 11, 15 and 17 use a finite computation.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25654183](https://doi.org/10.5281/zenodo.25654183)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25654182](https://doi.org/10.5281/zenodo.25654182)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [aceska-lort-ripperger-wilcher-five-node-three-cycles](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-three-cycles?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-three-cycles?version=1
+Haobo Ma, Wenlin Zhang (2026). Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 1. https://doi.org/10.5281/zenodo.25654183
 
 ## Statement progress
 
